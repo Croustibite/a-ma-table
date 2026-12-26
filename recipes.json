@@ -178,5 +178,714 @@
       "Ajouter la sauce soja, le lait de coco et les cubes de Golden Curry.",
       "Laisser fondre et épaissir à feu doux. Ajouter un peu d’eau si nécessaire, puis servir avec le poulet."
     ]
+  },
+  {
+    "title": "Prepmeal Poulet de Méditerranée",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "3 portions",
+    "source": "https://www.tiktok.com/@alex_pyx2/video/7719856650315713831",
+    "description": "Poulet, riz et salade de tomates : les éléments d’un repas à préparer à l’avance.",
+    "ingredients": [
+      "600 g de poulet",
+      "600 g de riz cuit",
+      "1 oignon blanc",
+      "1 citron vert",
+      "Sel, poivre, paprika, ail, cumin et concentré de tomates",
+      "50 ml d’eau",
+      "300 g de tomates cerises",
+      "90 g d’oignons rouges",
+      "Persil, citron, sel, poivre et huile d’olive"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Boulettes brocolis",
+    "category": "Entrées",
+    "time": "Non précisé",
+    "servings": "8 boulettes",
+    "source": "https://www.tiktok.com/@alex_pyx2/video/7716896993347439905",
+    "description": "Des boulettes au brocoli et aux fromages, avec une sauce au skyr.",
+    "ingredients": [
+      "1 brocoli",
+      "30 g de mozzarella râpée",
+      "20 g de parmesan",
+      "2 œufs",
+      "30 g de Maïzena",
+      "Sel, poivre, paprika et huile d’olive",
+      "Sauce : skyr, mayonnaise, moutarde et paprika"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Poulet mariné & patates au parmesan",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "3 portions",
+    "source": "https://www.tiktok.com/@joladiete/video/7693933358719470881",
+    "description": "Poulet mariné et pommes de terre enrobées d’une sauce au parmesan.",
+    "ingredients": [
+      "600 g de blanc de poulet",
+      "2 poivrons",
+      "Jus d’un citron",
+      "Paprika, curry, origan, ail en poudre, ail frais, piment de Cayenne et sel",
+      "20 g de Saint-Moret 8 %",
+      "1 kg de pommes de terre",
+      "Ail semoule, romarin, paprika et huile d’olive",
+      "25 cl de lait",
+      "50 g de Saint-Moret 8 %",
+      "60 g de parmesan",
+      "Origan et poivre"
+    ],
+    "steps": [
+      "Couper les pommes de terre en petits cubes, les assaisonner avec l’ail, le romarin, le paprika, le sel, l’huile et le parmesan.",
+      "Cuire 30 à 40 minutes à 200 °C au four ou à l’air fryer.",
+      "Couper le poulet en cubes et le mélanger avec les poivrons, les épices, l’ail et le jus de citron.",
+      "Faire sauter le poulet mariné environ 6 minutes dans une poêle huilée. Ajouter le fromage frais lorsque le poulet est cuit.",
+      "Faire chauffer le lait, le parmesan et le fromage frais avec le poivre et l’origan. Laisser réduire puis mélanger avec les pommes de terre."
+    ]
+  },
+  {
+    "title": "Overnight oats brownie",
+    "category": "Desserts",
+    "time": "Non précisé",
+    "servings": "1 portion",
+    "source": "https://www.tiktok.com/@alex_pyx2/video/7716558833597812007",
+    "description": "Des overnight oats au cacao et au chocolat.",
+    "ingredients": [
+      "50 g de flocons d’avoine",
+      "100 g de skyr",
+      "100 ml de lait d’amandes",
+      "30 g de whey chocolat",
+      "20 g de cacao non sucré",
+      "5 g de graines de chia",
+      "Sirop d’érable",
+      "Extrait de vanille",
+      "10 g de pépites de chocolat",
+      "10 g de chocolat noir fondu"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Zucchini wrap",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "1 wrap",
+    "source": "https://www.tiktok.com/@bourr_/video/7713657894520081697",
+    "description": "Un wrap à base de courgette, garni de jambon, avocat et mozzarella.",
+    "ingredients": [
+      "1 courgette",
+      "1 œuf",
+      "150 g de jambon",
+      "2 Carré Frais 0 %",
+      "¼ d’avocat",
+      "30 g de mozzarella",
+      "4 tranches de tomate",
+      "Salade et oignon"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Pizza pour les Italiens",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "1 portion",
+    "source": "https://www.tiktok.com/@alex_pyx2/video/7716150737771728161",
+    "description": "Une pizza express sur une base de wrap.",
+    "ingredients": [
+      "50 g de chorizo",
+      "30 g de mozzarella râpée",
+      "20 g de parmesan",
+      "2 œufs",
+      "1 wrap low-cal"
+    ],
+    "steps": []
+  },
+  {
+    "title": "High Protein Creamy Street Corn Pasta Salad",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "7 portions",
+    "source": "https://www.tiktok.com/@aussiefitness/video/7715897621667122440",
+    "description": "Salade de pâtes au poulet, maïs rôti et sauce crémeuse chipotle-citron vert.",
+    "ingredients": [
+      "1,05 kg de blanc de poulet",
+      "Épices : sel, ail, oignon, paprika fumé, cumin et piment",
+      "400 g de maïs",
+      "500 g de cottage cheese allégé",
+      "50 ml de mayonnaise légère",
+      "Sauce chipotle, miel, tajín et jus de citron vert",
+      "580 g de pâtes spirales",
+      "100 g de bacon cuit",
+      "2 jalapeños",
+      "1 oignon rouge",
+      "50 g de feta allégée",
+      "Coriandre fraîche (facultatif)"
+    ],
+    "steps": [
+      "Assaisonner le poulet et le faire cuire à la poêle jusqu’à ce qu’il soit cuit. Couper en cubes.",
+      "Faire rôtir le maïs dans la même poêle avec le sel, le paprika et le tajín.",
+      "Cuire les pâtes selon les instructions du paquet puis les laisser refroidir.",
+      "Mixer les ingrédients de la sauce jusqu’à obtenir une texture lisse.",
+      "Mélanger les pâtes, le poulet, le bacon, les jalapeños, l’oignon, la feta, le maïs, la coriandre et la sauce."
+    ]
+  },
+  {
+    "title": "Rice bowl karaage",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "1 portion",
+    "source": "https://www.tiktok.com/@alex_pyx2/video/7714366533320887585",
+    "description": "Un bol de riz garni de poulet karaage, chou et concombre.",
+    "ingredients": [
+      "150 g de riz cuit",
+      "200 g de poulet karaage",
+      "50 g de chou blanc",
+      "20 g de concombre",
+      "10 g d’oignon",
+      "Sauce : sriracha, soja, mayonnaise, huile de sésame et citron"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Smash burger",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "2 burgers",
+    "source": "https://www.tiktok.com/@alex_pyx2/video/7713980477513731367",
+    "description": "Un smash burger accompagné d’une sauce maison.",
+    "ingredients": [
+      "2 buns",
+      "500 g de viande hachée",
+      "1 oignon",
+      "Cornichons",
+      "Sauce : ketchup, mayonnaise, skyr, moutarde, cornichon et eau de cornichon",
+      "Sel, poivre et paprika"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Barres chocolat & soja crispies",
+    "category": "Desserts",
+    "time": "Non précisé",
+    "servings": "Environ 30 barres",
+    "source": "https://www.tiktok.com/@rorocuistot/video/7713551661582552353",
+    "description": "Des barres croustillantes au soja et au chocolat.",
+    "ingredients": [
+      "375 g de soja crispies",
+      "750 g de chocolat noir",
+      "150 g de miel",
+      "2,5 cuillères à soupe d’huile de coco",
+      "200 g de chocolat blanc",
+      "Fleur de sel"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Burrito pizza poulet pepperoni",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "5 burritos",
+    "source": "https://www.tiktok.com/@jimmyjumbeast/video/7712189874647878945",
+    "description": "Un burrito façon pizza au poulet, chorizo et fromages.",
+    "ingredients": [
+      "850 g de blanc de poulet cru",
+      "5 wraps extra fins",
+      "100 g de chorizo bœuf/dinde pour la farce",
+      "15 rondelles de chorizo pour l’extérieur",
+      "150 g de sauce pizza ou tomate",
+      "100 g de Carré Frais 0 %",
+      "125 g de mozzarella",
+      "40 g de cheddar râpé",
+      "40 g de parmesan",
+      "Ail, paprika fumé, oignon en poudre, origan, sel et poivre"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Cornflake hot honey chicken tenders",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "4 portions",
+    "source": "https://www.tiktok.com/@thezachchoi/video/7709210971407043871",
+    "description": "Des tenders croustillants nappés de miel pimenté, servis avec une sauce ranch.",
+    "ingredients": [
+      "Poulet : 4 à 6 filets tendres, babeurre, sauce piquante, sel, poivre, ail et paprika fumé",
+      "Panure : farine, œufs et cornflakes écrasés",
+      "Sauce ranch : mayonnaise, babeurre, aneth, ail, oignon, vinaigre ou citron, sel et poivre",
+      "Glaçage : miel, ail, sauce piquante, beurre, vinaigre de cidre et flocons de piment"
+    ],
+    "steps": [
+      "Préparer la sauce ranch en mélangeant ses ingrédients, puis réserver au frais.",
+      "Mélanger le babeurre, la sauce piquante et les épices. Ajouter le poulet et laisser mariner 30 minutes à 4 heures au réfrigérateur.",
+      "Préparer trois bols : farine assaisonnée, œufs battus et cornflakes écrasés. Enrober le poulet dans cet ordre.",
+      "Cuire les tenders jusqu’à ce qu’ils soient dorés et cuits à cœur.",
+      "Faire revenir l’ail dans le beurre, ajouter le miel, la sauce piquante, le vinaigre et les flocons de piment. Napper le poulet."
+    ]
+  },
+  {
+    "title": "Salade de pommes de terre japonaise protéinée",
+    "category": "Entrées",
+    "time": "Non précisé",
+    "servings": "3 portions",
+    "source": "https://www.tiktok.com/@panaceapalm/video/7708448232342424854",
+    "description": "Une salade de pommes de terre, œufs, bacon et sauce crémeuse.",
+    "ingredients": [
+      "80 g de yaourt grec 0 %",
+      "80 g de mayonnaise légère",
+      "2 c. à café de moutarde de Dijon",
+      "Poivre noir",
+      "50 à 80 ml de lait allégé",
+      "2 c. à soupe de vinaigre de cidre",
+      "4 œufs durs",
+      "260 g de pommes de terre cuites",
+      "200 g de bacon en dés",
+      "2 mini concombres",
+      "Carotte en dés (facultatif)",
+      "Assaisonnement dashi ou MSG (facultatif)"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Loaded fries à la coréenne",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "2 portions",
+    "source": "https://www.tiktok.com/@swiss.fitcook/video/7591910558463462678",
+    "description": "Des frites garnies de bœuf coréen et d’une sauce verte fraîche.",
+    "ingredients": [
+      "400 g de pommes de terre",
+      "300 g de bœuf haché 5 %",
+      "3 oignons verts",
+      "1 gousse d’ail",
+      "Gochujang, sauce soja claire et foncée, vinaigre de riz et huile de sésame",
+      "80 g de fromage blanc 0 %",
+      "Jus et zeste d’un demi-citron vert",
+      "Coriandre fraîche",
+      "Paprika, ail en poudre, poivre, sel et graines de sésame"
+    ],
+    "steps": [
+      "Couper les pommes de terre en frites, assaisonner et cuire à l’air fryer 18 à 22 minutes à 190 °C en secouant régulièrement.",
+      "Faire cuire le bœuf haché dans une poêle chaude. Ajouter les oignons verts et l’ail.",
+      "Ajouter le gochujang, les sauces soja, le vinaigre de riz et l’huile de sésame. Laisser réduire 1 à 2 minutes.",
+      "Mixer le fromage blanc, le jus et le zeste de citron vert, la coriandre et le sel.",
+      "Dresser les frites avec le bœuf, la sauce verte, les oignons verts et les graines de sésame."
+    ]
+  },
+  {
+    "title": "Nouilles poulet miel & ail",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "5 portions",
+    "source": "https://www.tiktok.com/@panaceapalm/video/7678334813312404769",
+    "description": "Des nouilles accompagnées de poulet assaisonné et d’une sauce miel-ail.",
+    "ingredients": [
+      "800 g de blanc de poulet",
+      "Huile de sésame, poivre blanc et sauce soja",
+      "Farine et fécule de maïs",
+      "4 gousses d’ail",
+      "Assaisonnement barbecue chinois",
+      "90 ml de sauce soja réduite en sel",
+      "90 g de miel",
+      "600 g de nouilles moyennes",
+      "Graines de sésame et oignons verts"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Cacio e pepe",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "2 portions",
+    "source": "https://www.tiktok.com/@feenixchef/video/7707713792691424545",
+    "description": "La recette italienne classique aux pâtes, pecorino et poivre noir.",
+    "ingredients": [
+      "200 g de spaghetti",
+      "120 g de pecorino romano",
+      "3 g de poivre noir",
+      "1 louche d’eau de cuisson des pâtes"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Mochis au chocolat",
+    "category": "Desserts",
+    "time": "Non précisé",
+    "servings": "Non précisé",
+    "source": "https://www.tiktok.com/@on_est_gourmands/video/7707339019377544481",
+    "description": "Des mochis au cacao garnis de ganache au chocolat.",
+    "ingredients": [
+      "120 g de farine de riz gluant",
+      "30 g de farine de maïs",
+      "200 g de lait",
+      "12 g de cacao non sucré",
+      "40 g de sucre",
+      "20 g d’huile",
+      "Ganache au chocolat bien froide"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Butternut gratinée au poulet, crème de parmesan et noix",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "3 portions",
+    "source": "https://www.tiktok.com/@charlie.ma.vie/video/7567463026698292502",
+    "description": "Un gratin de butternut et poulet à la crème de parmesan et aux noix.",
+    "ingredients": [
+      "½ butternut",
+      "300 g de poulet",
+      "15 g de beurre",
+      "300 g de crème légère",
+      "1 bouillon de volaille",
+      "1 c. à soupe d’ail fumé",
+      "60 g de parmesan",
+      "5 g de persil",
+      "30 g de noix concassées"
+    ],
+    "steps": [
+      "Couper, vider et éplucher la butternut, puis la couper en fines tranches.",
+      "Saisir les morceaux de poulet environ 7 minutes et réserver.",
+      "Effilocher le poulet et alterner dans un plat les couches de butternut, de poulet et de crème. Terminer par la crème et ajouter les noix.",
+      "Cuire 40 minutes à 200 °C. Couvrir les 30 premières minutes avec du papier cuisson."
+    ]
+  },
+  {
+    "title": "Sauce au poivre",
+    "category": "Accompagnements",
+    "time": "Non précisé",
+    "servings": "Non précisé",
+    "source": "https://www.tiktok.com/@lechefologue/video/7706209558934474017",
+    "description": "Une sauce au poivre à servir avec une viande ou un plat de ton choix.",
+    "ingredients": [
+      "30 g de beurre",
+      "15 g de poivre",
+      "70 ml de whisky ou cognac",
+      "200 ml de fond de bœuf",
+      "200 ml de crème"
+    ],
+    "steps": []
+  },
+  {
+    "title": "High Protein Honey BBQ Chicken Mac & Cheese",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "4 portions",
+    "source": "https://www.tiktok.com/@aussiefitness/video/7548790092433804565",
+    "description": "Des macaronis crémeux au poulet, cheddar et sauce barbecue au miel.",
+    "ingredients": [
+      "700 g de blanc de poulet",
+      "Sel, oignon en poudre, paprika fumé et ail en poudre",
+      "1 c. à café d’huile d’olive",
+      "25 g de miel",
+      "85 g de sauce barbecue",
+      "320 g de macaroni",
+      "340 ml de lait évaporé écrémé",
+      "80 g de fromage frais léger",
+      "Bouillon de poulet en poudre",
+      "100 g de cheddar léger râpé"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Bun +40 g de protéines",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "1 portion",
+    "source": "https://www.tiktok.com/@matthieu_fitjf/video/7572247074952039702",
+    "description": "Un bun maison garni de sauce tomate, bœuf et mozzarella.",
+    "ingredients": [
+      "50 g de mozzarella di cucina",
+      "60 g de farine de blé",
+      "60 g de skyr",
+      "2,5 g de levure chimique",
+      "50 g de sauce tomate",
+      "75 g de bœuf haché 5 %"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Poulet façon tuscan crémeux",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "4 portions",
+    "source": "https://www.tiktok.com/@jalalsamfit/video/7236797175223700762",
+    "description": "Poulet crémeux aux tomates cerises, épinards et parmesan.",
+    "ingredients": [
+      "700 g de poulet en cubes",
+      "4 gousses d’ail",
+      "Basilic séché, flocons de piment, sel et paprika fumé",
+      "3 c. à café d’huile d’olive",
+      "Tomates cerises",
+      "Épinards",
+      "350 ml de lait allégé",
+      "150 g de fromage frais léger",
+      "40 g de parmesan",
+      "60 à 70 g de concentré de tomate",
+      "Riz basmati cuit pour servir"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Wraps poulet croustillant ail & parmesan",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "10 wraps",
+    "source": "https://www.tiktok.com/@jalalsamfit/video/7622374068016123158",
+    "description": "Des wraps garnis de poulet croustillant au parmesan et d’une sauce crémeuse.",
+    "ingredients": [
+      "600 g de hauts de cuisse de poulet désossés",
+      "600 g de blanc de poulet",
+      "Sel, flocons de piment, persil, herbes italiennes, paprika et ail",
+      "200 g de parmesan râpé",
+      "Huile d’olive",
+      "350 g de lait évaporé léger",
+      "80 g de parmesan pour la sauce",
+      "100 g de fromage frais léger",
+      "15 g de beurre léger",
+      "10 wraps",
+      "Laitue, tomates et oignons"
+    ],
+    "steps": [
+      "Couper le poulet en cubes et le mélanger avec les assaisonnements, le parmesan et l’huile.",
+      "Faire chauffer le beurre et les épices, puis ajouter le lait évaporé, le parmesan et le fromage frais. Mélanger jusqu’à obtenir une sauce lisse.",
+      "Étaler le poulet sur une plaque et cuire 20 à 22 minutes à 200 °C.",
+      "Mélanger le poulet chaud avec un peu de parmesan et de persil.",
+      "Garnir les wraps de laitue, oignon, tomate, poulet croustillant et sauce."
+    ]
+  },
+  {
+    "title": "Œufs japonais",
+    "category": "Entrées",
+    "time": "Non précisé",
+    "servings": "12 œufs",
+    "source": "https://www.tiktok.com/@bourr_/video/7701790053281959200",
+    "description": "Des œufs marinés aux saveurs japonaises, avec cébettes, gingembre et sésame.",
+    "ingredients": [
+      "12 œufs",
+      "2 gousses d’ail",
+      "2 cébettes",
+      "Sésame grillé",
+      "Flocons de piment",
+      "Coriandre fraîche",
+      "Gingembre frais",
+      "1 carotte",
+      "Sauce soja",
+      "Eau et vinaigre de riz"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Blanket dumplings porc & crevettes",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "Non précisé",
+    "source": "https://www.tiktok.com/@haileyateit/video/7695122192366931231",
+    "description": "Des dumplings au porc et aux crevettes cuits à la poêle sous leur pâte.",
+    "ingredients": [
+      "450 g de porc haché",
+      "10 crevettes hachées",
+      "2 oignons verts",
+      "Poudre de poulet",
+      "Sauce huître",
+      "Sauce soja",
+      "Sucre",
+      "Gingembre",
+      "Vin de cuisson (facultatif)",
+      "Poivre noir",
+      "Bouillon de poulet",
+      "Feuilles à dumplings ou wontons",
+      "Pour servir : oignons verts, graines de sésame et huile pimentée"
+    ],
+    "steps": [
+      "Mélanger le porc, les crevettes, les oignons verts, les assaisonnements et le bouillon jusqu’à obtenir une farce homogène.",
+      "Déposer des portions de farce dans une poêle légèrement huilée.",
+      "Placer une feuille à dumpling sur chaque portion et presser les bords.",
+      "Ajouter un peu de bouillon, couvrir et cuire à feu moyen-doux 10 à 15 minutes, jusqu’à cuisson complète.",
+      "Laisser évaporer le bouillon restant et faire légèrement dorer le dessous. Garnir."
+    ]
+  },
+  {
+    "title": "Hot honey crispy chicken burgers",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "4 burgers",
+    "source": "https://www.tiktok.com/@zoyacooks7/video/7697673481445510432",
+    "description": "Des burgers de poulet croustillant nappés de miel pimenté.",
+    "ingredients": [
+      "500 g de poulet",
+      "300 ml de babeurre",
+      "Vinaigre blanc, sauce piquante et 1 œuf",
+      "Paprika, poivre, ail, oignon et sel",
+      "Farine et fécule de maïs",
+      "Mayonnaise, eau, ail, oignon, poivre, sel, persil et citron pour la sauce",
+      "Beurre, huile, sauce piquante et miel pour le glaçage",
+      "4 pains à burger et cornichons"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Hot honey chicken caesar sandwiches",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "Non précisé",
+    "source": "https://www.tiktok.com/@thesapor/video/7695158790487936269",
+    "description": "Un sandwich au poulet croustillant, salade César et sauce miel pimenté.",
+    "ingredients": [
+      "Blanc de poulet",
+      "Babeurre, jus de cornichon et sauce piquante",
+      "Œuf, ail, oignon, origan et paprika fumé",
+      "Chapelure panko et farine",
+      "Mayonnaise, citron, parmesan, huile d’olive, Worcestershire, moutarde de Dijon et pâte d’anchois",
+      "Laitue romaine",
+      "Beurre, miel et sauce piquante",
+      "Pains briochés, parmesan et beurre à l’ail"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Pâtes au Mont d’Or et saucisse de Montbéliard",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "Non précisé",
+    "source": "https://www.tiktok.com/@chesterfoodies/video/7687233833816608033",
+    "description": "Des pâtes dans une sauce crémeuse au Mont d’Or et à la saucisse de Montbéliard.",
+    "ingredients": [
+      "250 g de pâtes",
+      "2 saucisses de Montbéliard",
+      "1 oignon",
+      "2 gousses d’ail",
+      "2 c. à soupe de crème",
+      "1 Mont d’Or",
+      "15 cl de vin blanc du Jura",
+      "Poivre et persil frais"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Cordon bleu au fromage à raclette fumé",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "2 personnes",
+    "source": "https://www.tiktok.com/@leparisdalexis/video/7691353225907293472",
+    "description": "Un cordon bleu de poulet garni de jambon et de raclette fumée.",
+    "ingredients": [
+      "300 g de hauts de cuisse de poulet",
+      "170 g de fromage à raclette fumé",
+      "40 g de jambon cru",
+      "40 g de jambon blanc",
+      "100 g de chapelure",
+      "1 œuf",
+      "40 g de farine",
+      "Sel et poivre"
+    ],
+    "steps": [
+      "Aplatir les morceaux de poulet entre deux feuilles de papier cuisson ou de film alimentaire. Saler et poivrer.",
+      "Garnir de jambon et de fromage, puis rouler chaque cordon bleu serré dans du film alimentaire.",
+      "Cuire au four vapeur à 100 °C pendant 25 minutes ou à l’eau bouillante pendant 15 minutes. Refroidir avant de retirer le film.",
+      "Passer dans la farine, l’œuf battu puis la chapelure.",
+      "Laisser reposer au réfrigérateur, puis faire dorer dans une huile chaude. Terminer 15 minutes au four pour réchauffer le cœur."
+    ]
+  },
+  {
+    "title": "Pancakes aux myrtilles",
+    "category": "Desserts",
+    "time": "Non précisé",
+    "servings": "10 pancakes (recette source)",
+    "source": "https://www.tiktok.com/@noahperlofit/video/7691164947404868895",
+    "description": "Des pancakes au cottage cheese et aux myrtilles.",
+    "ingredients": [
+      "Cottage cheese allégé",
+      "Œufs",
+      "Extrait de vanille",
+      "Sirop d’érable sans sucre",
+      "Farine avec levure incorporée",
+      "300 g de mini-myrtilles"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Overnight oats myrtille citron",
+    "category": "Desserts",
+    "time": "Non précisé",
+    "servings": "Non précisé",
+    "source": "https://www.tiktok.com/@alex_pyx2/video/7683477614475889953",
+    "description": "Des overnight oats aux myrtilles, citron et skyr.",
+    "ingredients": [
+      "150 g de flocons d’avoine",
+      "200 g de myrtilles",
+      "1 citron jaune et ses zestes",
+      "150 ml de lait d’amandes",
+      "600 g de skyr",
+      "90 g de whey",
+      "Miel et extrait de vanille"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Poulet braisé aux oignons",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "3 cuisses",
+    "source": "https://www.tiktok.com/@olivier.lin1/video/7691334866918673666",
+    "description": "Du poulet braisé aux oignons, nappé d’une sauce soja brillante.",
+    "ingredients": [
+      "3 cuisses de poulet désossées",
+      "1 gros oignon blanc",
+      "Cébette",
+      "Sauce soja foncée",
+      "Pour la sauce : 3 c. à soupe de sauce soja, 1 c. à soupe de sauce aux champignons, ½ c. à soupe de pâte de soja fermenté, poivre noir, 2 c. à café de sucre et 200 ml d’eau",
+      "Fécule de pomme de terre (facultatif pour épaissir)"
+    ],
+    "steps": [
+      "Déposer le poulet côté peau dans une poêle chaude avec une pincée de sel. Laisser dorer.",
+      "Retourner le poulet, ajouter l’oignon émincé et laisser suer quelques minutes.",
+      "Verser la sauce préparée et ajouter un trait de sauce soja foncée.",
+      "Laisser réduire doucement jusqu’à ce que le poulet soit cuit et la sauce réduite. Ajouter un peu de fécule diluée si nécessaire.",
+      "Servir avec les oignons et la cébette."
+    ]
+  },
+  {
+    "title": "Assiette after gym",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "Non précisé",
+    "source": "https://www.tiktok.com/@bourr_/video/7690260334187203873",
+    "description": "Une assiette de poulet, patate douce, maïs et cottage cheese.",
+    "ingredients": [
+      "250 g de poulet",
+      "250 g de patate douce",
+      "50 g de maïs",
+      "100 g de cottage cheese",
+      "5 g de miel",
+      "¼ d’avocat",
+      "Oignon rouge",
+      "Ciboulette",
+      "Mélange d’épices",
+      "1 citron vert"
+    ],
+    "steps": []
+  },
+  {
+    "title": "Tarte d’automne butternut & champignons",
+    "category": "Plats",
+    "time": "Non précisé",
+    "servings": "Non précisé",
+    "source": "https://www.tiktok.com/@chesterfoodies/video/7691330380707679520",
+    "description": "Une tarte aux légumes de saison, butternut, champignons et cancoillotte.",
+    "ingredients": [
+      "1 petite butternut",
+      "500 g de champignons de Paris",
+      "2 échalotes",
+      "2 gousses d’ail",
+      "4 œufs",
+      "1 gros pot de cancoillotte nature",
+      "5 cl de lait",
+      "1 c. à café de moutarde",
+      "Beurre, persil, sel et poivre"
+    ],
+    "steps": [
+      "La source indique une cuisson d’environ 45 minutes à 190 °C, sans détailler les autres étapes."
+    ]
   }
 ]
